@@ -6,7 +6,7 @@ I got this working for my Pixel 3 but we will need a more complete list:
 # TODO:
 
 - [] Make a complete udev rule list
-- [] Make a script to detect the android device bus/ address to put in the podman run command
+- [x] Make a script to detect the android device bus/ address to put in the podman run command
 
 
 Right now you need to run `lsusb` and change the `--device` parameter to match the output
