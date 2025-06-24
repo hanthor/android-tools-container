@@ -5,7 +5,8 @@ run-container:
     podman run -it --privileged \
           --mount type=bind,source=/dev/bus/usb,target=/dev/bus/usb \
           --volume /sys/class/:/sys/class/ \
-          --device /dev/bus/usb/003/019:/dev/bus/usb/003/019 \
+          --volume $(pwd)/images:/home/androiduser/images \
+          --device /dev/bus/usb/003/027:/dev/bus/usb/003/027 \
           android-adb-fastboot
 
 

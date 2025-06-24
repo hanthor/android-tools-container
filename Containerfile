@@ -38,7 +38,7 @@ RUN useradd -ms /bin/bash androiduser
 RUN usermod -aG plugdev androiduser
 
 USER androiduser
-WORKDIR /home/androiduser
+WORKDIR /home/androiduser/images
 
 # Set the default command to bash, so you get a shell when you run the container.
 CMD ["/bin/bash"]
